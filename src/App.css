@@ -6,6 +6,11 @@
   gap: 1rem;
 }
 
+.body-region {
+  display: grid;
+  gap: 1rem;
+}
+
 .neumo-panel {
   background: #e9edf3;
   border-radius: 1rem;
@@ -48,54 +53,6 @@
 .layout-grid {
   display: grid;
   gap: 1rem;
-}
-
-.sidebar h2 {
-  margin: 0;
-  font-size: 1rem;
-  color: #1e3a8a;
-}
-
-.sidebar-list {
-  list-style: none;
-  padding: 0;
-  margin: 0.8rem 0 0;
-  display: grid;
-  gap: 0.55rem;
-}
-
-.sidebar-list li {
-  margin: 0;
-}
-
-.sidebar-btn {
-  width: 100%;
-  text-align: left;
-  padding: 0.55rem 0.7rem;
-  border-radius: 0.7rem;
-  border: 1px solid #d4dced;
-  color: #334155;
-  background: linear-gradient(145deg, #edf4ff, #dce7f8);
-  box-shadow:
-    inset 4px 4px 8px #d5dbe5,
-    inset -4px -4px 8px #ffffff;
-  cursor: pointer;
-  user-select: none;
-}
-
-.sidebar-btn.active {
-  color: #1d4ed8;
-  font-weight: 600;
-  background: linear-gradient(145deg, #dbeafe, #c7ddfb);
-}
-
-.sidebar-btn:hover {
-  background: linear-gradient(145deg, #e7f0ff, #d4e2f8);
-}
-
-.sidebar-btn:focus-visible {
-  outline: 2px solid #93c5fd;
-  outline-offset: 2px;
 }
 
 .hero-copy {
@@ -296,6 +253,35 @@
   margin-bottom: 0.65rem;
 }
 
+.meta-right {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.meta-reactions {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.reaction-btn {
+  border: 1px solid #cfd7e3;
+  background: #edf1f6;
+  border-radius: 999px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.76rem;
+  color: #334155;
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
+  cursor: pointer;
+  box-shadow:
+    3px 3px 8px #d6dce6,
+    -3px -3px 8px #ffffff;
+}
+
 .tag {
   text-transform: capitalize;
   font-weight: 600;
@@ -359,6 +345,143 @@
   margin: 0;
 }
 
+.card-actions {
+  margin-top: 0.75rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  border: 1px solid #cfd7e3;
+  background: #edf1f6;
+  border-radius: 0.65rem;
+  padding: 0.4rem 0.65rem;
+  font-size: 0.82rem;
+  color: #334155;
+  cursor: pointer;
+  user-select: none;
+  box-shadow:
+    4px 4px 10px #d6dce6,
+    -4px -4px 10px #ffffff;
+}
+
+.action-btn:hover {
+  background: #dfe7f3;
+}
+
+.comment-panel {
+  margin-top: 0.65rem;
+  border: 1px solid #d3dae5;
+  background: #edf1f6;
+  border-radius: 0.75rem;
+  padding: 0.6rem;
+  box-shadow:
+    inset 3px 3px 8px #d5dce7,
+    inset -3px -3px 8px #ffffff;
+}
+
+.comment-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.82rem;
+  color: #475569;
+}
+
+.comment-input-row {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.comment-input-row input {
+  flex: 1;
+  border: 1px solid #cfd7e3;
+  background: #f2f5fa;
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  font-size: 0.84rem;
+  color: #334155;
+}
+
+.post-comment-btn {
+  border: 1px solid #bfceea;
+  background: #dbeafe;
+  color: #1e3a8a;
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.comment-list {
+  margin: 0.6rem 0 0;
+  padding-left: 1rem;
+  display: grid;
+  gap: 0.3rem;
+  color: #334155;
+  font-size: 0.84rem;
+}
+
+.card-source-wrap {
+  position: relative;
+  display: grid;
+  gap: 0.25rem;
+  color: #64748b;
+  min-width: 220px;
+}
+
+.source-line {
+  margin: 0;
+}
+
+.source-trigger {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  font-size: 0.82rem;
+}
+
+.source-trigger:hover {
+  color: #1e40af;
+}
+
+.source-modal {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  z-index: 5;
+  width: min(320px, 80vw);
+  background: #edf1f6;
+  border: 1px solid #d3dae5;
+  border-radius: 0.65rem;
+  padding: 0.55rem 0.65rem;
+  box-shadow:
+    inset 3px 3px 8px #d5dce7,
+    inset -3px -3px 8px #ffffff,
+    8px 8px 18px rgba(148, 163, 184, 0.35);
+}
+
+.source-modal p {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+}
+
+.source-modal ul {
+  margin: 0;
+  padding-left: 1rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.source-modal a {
+  color: #1d4ed8;
+  font-size: 0.82rem;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -389,13 +512,9 @@
     padding: 1.2rem;
   }
 
-  .layout-grid {
-    grid-template-columns: 240px 1fr;
-    align-items: start;
-  }
-
   .filters-row {
     grid-template-columns: 1fr 1fr;
     align-items: end;
   }
 }
+

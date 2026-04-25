@@ -295,12 +295,30 @@ const sourceDirectory = {
   'Civic tech summit': 'https://example.com/sources/civic-tech-summit',
 }
 
-export const records = baseRecords.map((record) => ({
-  ...record,
-  source: {
+const additionalSourcesById = {
+  'rec-101': ['Interview', 'Policy roundtable'],
+  'rec-105': ['Community outreach event'],
+  'rec-110': ['Press conference'],
+  'rec-116': ['TV debate', 'Legislative speech'],
+  'rec-120': ['Public manifesto'],
+}
+
+export const records = baseRecords.map((record) => {
+  const primarySource = {
     name: record.source,
     url: sourceDirectory[record.source] ?? 'https://example.com/sources/unknown',
-  },
-}))
+  }
+
+  const extraSourceNames = additionalSourcesById[record.id] ?? []
+  const extraSources = extraSourceNames.map((sourceName) => ({
+    name: sourceName,
+    url: sourceDirectory[sourceName] ?? 'https://example.com/sources/unknown',
+  }))
+
+  return {
+    ...record,
+    sources: [primarySource, ...extraSources],
+  }
+})
 
 export const recordTags = ['statement', 'vow', 'pov']
