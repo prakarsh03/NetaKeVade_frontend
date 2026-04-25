@@ -1,0 +1,401 @@
+.app-shell {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 1rem 0.9rem 1.4rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.neumo-panel {
+  background: #e9edf3;
+  border-radius: 1rem;
+  box-shadow:
+    10px 10px 22px #cdd3dd,
+    -10px -10px 22px #ffffff;
+  border: 1px solid #dde3ea;
+  padding: 1rem;
+}
+
+.top-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  align-items: center;
+  background: linear-gradient(145deg, #eaf0f8, #dce6f3);
+}
+
+.header-copy {
+  margin: 0;
+  max-width: 44ch;
+  color: #475569;
+}
+
+.hero-kicker {
+  font-size: 0.78rem;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+}
+
+.top-header h1 {
+  margin: 0.4rem 0;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  color: #0f172a;
+}
+
+.layout-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.sidebar h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: #1e3a8a;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.sidebar-list li {
+  margin: 0;
+}
+
+.sidebar-btn {
+  width: 100%;
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.7rem;
+  border: 1px solid #d4dced;
+  color: #334155;
+  background: linear-gradient(145deg, #edf4ff, #dce7f8);
+  box-shadow:
+    inset 4px 4px 8px #d5dbe5,
+    inset -4px -4px 8px #ffffff;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sidebar-btn.active {
+  color: #1d4ed8;
+  font-weight: 600;
+  background: linear-gradient(145deg, #dbeafe, #c7ddfb);
+}
+
+.sidebar-btn:hover {
+  background: linear-gradient(145deg, #e7f0ff, #d4e2f8);
+}
+
+.sidebar-btn:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.hero-copy {
+  margin: 0;
+  max-width: 52ch;
+  color: #475569;
+}
+
+.content-area {
+  display: grid;
+  gap: 1rem;
+}
+
+.dashboard h2 {
+  margin: 0.35rem 0;
+  color: #1e3a8a;
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+}
+
+.stats-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+
+.stat-card {
+  background: linear-gradient(145deg, #eef4ff, #dde8fb);
+  border: 1px solid #d0dbef;
+  border-radius: 0.8rem;
+  padding: 0.8rem;
+  box-shadow:
+    inset 3px 3px 7px #d6dce6,
+    inset -3px -3px 7px #ffffff;
+}
+
+.stat-label {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.stat-value {
+  margin: 0.35rem 0 0;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #1d4ed8;
+}
+
+.stat-card:nth-child(2) {
+  background: linear-gradient(145deg, #ecfff2, #daf5e4);
+  border-color: #c8e8d6;
+}
+
+.stat-card:nth-child(2) .stat-value {
+  color: #0f8a43;
+}
+
+.stat-card:nth-child(3) {
+  background: linear-gradient(145deg, #fff4e8, #fbe7d5);
+  border-color: #efd8bd;
+}
+
+.stat-card:nth-child(3) .stat-value {
+  color: #b45309;
+}
+
+.stat-card:nth-child(4) {
+  background: linear-gradient(145deg, #f8efff, #ecddff);
+  border-color: #decaf7;
+}
+
+.stat-card:nth-child(4) .stat-value {
+  color: #7e22ce;
+}
+
+.toolbar {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.chip-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border: 1px solid #d6dce6;
+  background: #edf1f6;
+  color: #374151;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+  cursor: pointer;
+  user-select: none;
+  box-shadow:
+    4px 4px 10px #d6dce6,
+    -4px -4px 10px #ffffff;
+}
+
+.chip.active {
+  background: #dbe3ef;
+  color: #0f172a;
+  border-color: #c4cfde;
+}
+
+.filters-row {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.source-filter {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.source-filter span {
+  color: #475569;
+  font-size: 0.86rem;
+}
+
+.source-filter select {
+  border: 1px solid #d3dae5;
+  background: #edf1f6;
+  border-radius: 0.7rem;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.92rem;
+  color: #334155;
+  box-shadow:
+    inset 3px 3px 8px #d5dce7,
+    inset -3px -3px 8px #ffffff;
+}
+
+.search-wrap input {
+  width: 100%;
+  border: 1px solid #d3dae5;
+  border-radius: 0.7rem;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.95rem;
+  outline: none;
+  background: #edf1f6;
+  color: #334155;
+  box-shadow:
+    inset 3px 3px 8px #d5dce7,
+    inset -3px -3px 8px #ffffff;
+}
+
+.search-input-row {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.search-wrap input:focus {
+  border-color: #93a6c1;
+}
+
+.clear-search {
+  border: 1px solid #d3dae5;
+  background: #edf1f6;
+  border-radius: 0.7rem;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.86rem;
+  color: #334155;
+  cursor: pointer;
+  user-select: none;
+  box-shadow:
+    4px 4px 10px #d6dce6,
+    -4px -4px 10px #ffffff;
+}
+
+.clear-search:hover {
+  background: #dfe7f3;
+}
+
+.results-summary {
+  margin: 0;
+  color: #475569;
+  font-size: 0.88rem;
+}
+
+.feed {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.feed-card,
+.empty-state {
+  padding: 0.95rem 1rem;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-bottom: 0.65rem;
+}
+
+.tag {
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.24rem 0.55rem;
+  border-radius: 999px;
+}
+
+.tag-statement {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.tag-vow {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.tag-pov {
+  background: #fae8ff;
+  color: #a21caf;
+}
+
+.meta-date {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.82rem;
+}
+
+.feed-card h2 {
+  margin: 0;
+  font-size: 1.06rem;
+  color: #0f172a;
+}
+
+.meta-location {
+  margin: 0.35rem 0 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.statement-text {
+  margin: 0.7rem 0;
+  color: #1e293b;
+}
+
+.card-footer {
+  border-top: 1px dashed #cdd5e2;
+  padding-top: 0.65rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  color: #64748b;
+  font-size: 0.84rem;
+}
+
+.card-footer p,
+.empty-state p,
+.empty-state h2 {
+  margin: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.page-footer {
+  text-align: center;
+  color: #475569;
+  font-size: 0.88rem;
+}
+
+@media (min-width: 768px) {
+  .app-shell {
+    padding: 1.3rem;
+    gap: 1.2rem;
+  }
+
+  .neumo-panel,
+  .feed-card,
+  .empty-state {
+    padding: 1.2rem;
+  }
+
+  .layout-grid {
+    grid-template-columns: 240px 1fr;
+    align-items: start;
+  }
+
+  .filters-row {
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+  }
+}
